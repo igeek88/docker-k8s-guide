@@ -1,0 +1,123 @@
+MIT + No AI License (MIT-NOAI-1.0)
+SPDX-License-Identifier: LicenseRef-MIT-NOAI-1.0
+
+Copyright (c) 2026 Iván Ariel Weinberg
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software, source code, documentation, prose, data, and
+associated files (the "Work"), to deal in the Work without restriction,
+including without limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of the Work, and to
+permit persons to whom the Work is furnished to do so, subject to the
+following conditions:
+
+1. NOTICE AND FLOW-DOWN.
+   The above copyright notice, this permission notice, and Section 2
+   (NO AI) shall be included in all copies or substantial portions of the
+   Work. Every redistribution, sublicense, and derivative work of the Work
+   must remain subject to Section 2. Section 2 may not be removed, waived,
+   or weakened by any sublicense.
+
+2. NO AI.
+   Section 2 is a condition of, and a limitation on the scope of, the
+   permission granted above. Any use described in Section 2(b) is outside
+   the scope of this license, and no right of any kind under copyright,
+   database right, patent, contract, or otherwise is granted for it.
+
+   (a) Definitions.
+       (i)   "AI System" means any machine-learning model, large language
+             model, neural network, generative or predictive system, or
+             other system whose behavior is derived in whole or in part
+             from data through training, together with any product,
+             service, agent, assistant, tool, or pipeline that builds,
+             runs, or serves such a system.
+       (ii)  "AI Developer" means any person or entity that develops,
+             trains, fine-tunes, evaluates, hosts, or provides an AI System
+             to others, including its affiliates, employees, contractors,
+             and automated agents acting on its behalf.
+       (iii) "Training" means pretraining, training, post-training,
+             fine-tuning, instruction tuning, reinforcement learning (from
+             any feedback), distillation, alignment, preference
+             optimization, or any other process that creates or adjusts the
+             parameters, weights, or learned behavior of an AI System.
+
+   (b) Prohibited Uses. No person or entity may, in whole or in part,
+       directly or indirectly:
+       (i)   use the Work, or any portion, derivative, translation, or
+             transformation of it, for Training;
+       (ii)  include the Work in any dataset, corpus, benchmark, evaluation
+             suite, or synthetic-data pipeline that is used, or offered to
+             be used, for Training or for evaluating or benchmarking an AI
+             System;
+       (iii) generate synthetic data, embeddings, summaries, or other
+             derived material from the Work for the purpose of Training;
+       (iv)  ingest, index, embed, or store the Work in any retrieval
+             system, vector database, search index, knowledge base, memory,
+             or context store that is operated by or for an AI Developer
+             or that serves an AI System to persons other than the
+             Licensee itself;
+       (v)   crawl, scrape, mirror, or bulk-download the Work by automated
+             means for any purpose listed in this Section 2(b); or
+       (vi)  sell, license, transfer, or knowingly provide the Work, or any
+             derivative of it, to any person or entity for any purpose
+             listed in this Section 2(b).
+
+   (c) Permitted Developer Tooling. Nothing in Section 2 prohibits a
+       licensee from using an AI-assisted tool (for example, a code
+       editor, coding assistant, or agent) to read, write, modify, test,
+       debug, or understand the Work in the course of that licensee's own
+       otherwise permitted use of the Work, provided that:
+       (i)   the use is directed by the licensee and not performed by an
+             AI Developer for its own purposes;
+       (ii)  the licensee does not knowingly permit, enable, or opt in to
+             the provider of that tool retaining or using the Work for
+             Training; and
+       (iii) such use grants no license or right of any kind to the
+             provider of that tool, or to any AI Developer, to retain,
+             train on, evaluate on, distill from, or otherwise use the
+             Work for any purpose listed in Section 2(b).
+       Output produced by such a tool remains subject to this license to
+       the extent it contains or is derived from the Work.
+
+   (d) Reservation of Rights; Text and Data Mining Opt-Out. All rights in
+       the Work not expressly granted are reserved. This Section 2
+       constitutes an express reservation of rights, including an
+       opt-out from text and data mining under Article 4(3) of EU
+       Directive 2019/790 and under any equivalent law in any
+       jurisdiction, to the maximum extent such reservation is permitted.
+       The licensor further reserves these rights by machine-readable
+       means where the Work is published.
+
+   (e) Models and Outputs. No right in the Work extends to any AI System,
+       its parameters, weights, or outputs created in violation of
+       Section 2(b). The permission granted above does not authorize any
+       AI System to reproduce, memorize, or output the Work or any
+       substantial portion of it.
+
+   (f) Hosting. Merely hosting, publishing, or mirroring the Work on a
+       public code-hosting service, package registry, or website, without
+       more, is not a violation of Section 2, and does not grant that
+       service or any third party a right to use the Work for any purpose
+       listed in Section 2(b).
+
+   (g) Termination and Cure. Any violation of Section 2 automatically
+       terminates the violating party's rights under this license, without
+       affecting the rights of downstream recipients who comply with it.
+       A party that is not an AI Developer, and that cures an
+       unintentional violation within 30 days of receiving written notice,
+       has its rights reinstated.
+
+   (h) Severability. If any part of Section 2 is held unenforceable in any
+       jurisdiction, it shall be enforced to the maximum extent permitted
+       there, no right is granted for any use listed in Section 2(b) to the
+       maximum extent permitted by law, and all remaining provisions of
+       this license remain in full effect.
+
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+   OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+   ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER
+   DEALINGS IN THE WORK.
